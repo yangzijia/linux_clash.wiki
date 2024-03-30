@@ -1,4 +1,3 @@
-# ubuntu server 在terminal下配置科学上网
 ## 1、下载clash并上传到server
 从[这里](https://github.com/Kuingsmile/clash-core/releases)下载linux下的clash，这里使用的是clash-linux-amd64-v1.18.0.gz
 x64需要下载下面的文件，解压后是clash-linux-amd64-v1.18.0
@@ -86,7 +85,6 @@ sudo systemctl restart clash
 根据上述配置文件，export 命令变为
 ```
 export https_proxy=http://用户名1:密码1@127.0.0.1:12345 http_proxy=http://用户名1:密码1@127.0.0.1:12345 all_proxy=socks5://用户名1:密码1@127.0.0.1:12345
-
 ```
 ## 7、参考
 https://blog.iswiftai.com/posts/clash-linux/
